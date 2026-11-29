@@ -50,7 +50,6 @@ At Vespula, I contribute to both our own products and client projects across mob
 ### R&D and research
 
 - **UMAP** — A Turkish enterprise language-model project focused on private knowledge bases. I contribute to its **RAG and GraphRAG** components. Our team submitted the project to **TÜBİTAK BİGG**.
-- **Integrated Education Ecosystem** — An R&D initiative designed to connect a student AI assistant, teacher analytics and parent/administrator experiences through a custom LLM core. Our team submitted the initiative to **TÜBİTAK BİGG**.
 - **IAC 2026** — I presented an analytical study of edge/cloud inference placement for environmental monitoring at the International Astronautical Congress in Antalya.
 
 [Explore all projects, including DreamLab, Melodine and İkarus →](https://onurerentasci.com/en#projects)
@@ -116,3 +115,4 @@ At Vespula, I contribute to both our own products and client projects across mob
   <br />
   <a href="mailto:onurerentasci@gmail.com"><strong>Let's talk →</strong></a>
 </p>
+
